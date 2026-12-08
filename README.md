@@ -4,6 +4,8 @@
 
 An assistant adds a “download my data” button. The file opens, the tests pass, and the change looks ready. Whose records are in the file? Who decided which fields belong there? This open book starts with the questions an engineer needs to answer before shipping a feature.
 
+Start with the [preface](en/chapters/00-preface.md) or go straight to [chapter 1](en/chapters/01-from-writing-code-to-governing-software.md). The first three chapters follow a student attendance export from request to release decision.
+
 ## Who should read this book?
 
 Students, self-taught developers, and programmers who use AI coding assistants can start here. You should be familiar with variables, functions, and APIs. You can learn the security concepts as you read.

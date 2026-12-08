@@ -1,10 +1,16 @@
 en,es
 acceptance criterion,criterio de aceptación
+agent,agente
 authorization,autorización
 context,contexto
+CSV,CSV
+hallucination,alucinación
 invariant,invariante
 language model,modelo de lenguaje
 regression test,prueba de regresión
+rollback,reversión
+session,sesión
+snapshot,instantánea
 threat model,modelo de amenazas
 token,token
 tool call,llamada a herramienta

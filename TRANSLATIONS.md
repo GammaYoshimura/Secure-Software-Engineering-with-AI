@@ -2,7 +2,7 @@
 
 | Edition | Numbered chapters available | Human-reviewed translation | English source revision translated |
 | --- | --- | --- | --- |
-| [English](en/README.md) | 0 of 29 (0%) | Original | Current `main` |
+| [English](en/README.md) | 3 of 29 (10%) | Original | Current `main` |
 | [Español](es/README.md) | 0 of 29 (0%) | Pending | No chapters translated yet |
 
 Coverage counts numbered chapters against the planned 29. The preface, reader guides, glossary, and bibliography are tracked separately. Each edition maintains its own reader guide.
