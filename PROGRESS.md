@@ -7,7 +7,7 @@ A checked writing milestone means the draft is available. Edition review and rel
 - [x] 0.1 Create the repository structure.
 - [x] 0.2 Write the main README and language entry points.
 - [x] 0.3 Record milestones and editorial decisions.
-- [ ] 0.4 Add the licenses, contribution guide, translation registry, glossary, bibliography, and termbase.
+- [x] 0.4 Add the licenses, contribution guide, translation registry, glossary, bibliography, and termbase.
 - [ ] 0.5 Add Markdown and link checks.
 
 ## Milestone 1 — Preface and Part I
