@@ -2,7 +2,7 @@
 
 Follow the parts in order, or choose a topic below. Linked chapters are available to read. Other titles show the publication plan.
 
-[Español](../es/README.md) · [Project home](../README.md)
+[Read the preface](chapters/00-preface.md) · [Español](../es/README.md) · [Project home](../README.md)
 
 ## Part I — The paradigm shift
 
