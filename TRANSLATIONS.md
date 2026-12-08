@@ -7,6 +7,8 @@
 
 Coverage counts numbered chapters against the planned 29. The preface, reader guides, glossary, and bibliography are tracked separately. Each edition maintains its own reader guide.
 
+The Spanish [glossary](es/GLOSSARY.md) and [bibliography](es/BIBLIOGRAPHY.md) are available as drafts. Each file records the English revision used.
+
 ## Starting or updating an edition
 
 1. Choose a language code, such as `es`. Add a reader guide at `<language>/README.md` and link it from the root language table and the registry above.

@@ -8,6 +8,8 @@ Esta edición está pensada para estudiantes y para quienes ya programan con ayu
 
 El libro se escribe primero en inglés. Puedes consultar el [índice de la edición original](../en/README.md) y el [estado de las traducciones](../TRANSLATIONS.md). Los capítulos en español se incorporarán por partes después de revisar el original.
 
+Ya puedes consultar el [glosario](GLOSSARY.md) y la [bibliografía comentada](BIBLIOGRAPHY.md) en español. Ambos son borradores pendientes de revisión humana.
+
 ## Cómo colaborar
 
 Para proponer una traducción, indica la parte y la revisión del original que usarás. Consulta los [criterios de traducción](../TRANSLATIONS.md) y la [tabla de términos](../translation/termbase.csv). Otra persona podrá comparar tu borrador con esa misma revisión.
