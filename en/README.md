@@ -8,7 +8,7 @@ Follow the parts in order, or choose a topic below. Linked chapters are availabl
 
 1. [From Writing Code to Governing Software](chapters/01-from-writing-code-to-governing-software.md)
 2. [How AI Coding Assistants Work](chapters/02-how-ai-coding-assistants-work.md)
-3. The New Professional Profile
+3. [The New Professional Profile](chapters/03-the-new-professional-profile.md)
 
 ## Part II — Understanding how software works
 
