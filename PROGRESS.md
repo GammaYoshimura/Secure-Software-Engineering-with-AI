@@ -14,7 +14,7 @@ A checked writing milestone means the draft is available. Edition review and rel
 
 - [x] 1.1 Write the preface.
 - [x] 1.2 Write chapter 1.
-- [ ] 1.3 Write chapter 2.
+- [x] 1.3 Write chapter 2.
 - [ ] 1.4 Write chapter 3.
 - [ ] 1.5 Review terminology, thesis, exercises, and links.
 
